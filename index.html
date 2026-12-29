@@ -1,72 +1,69 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarCoffee | Cold coffee</title>
+<meta name="description" content="A cold coffee shop website where a glass fills up with ice, coffee and milk as you scroll, with a menu and an order basket.">
+<link rel="icon" href="img/bean.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/bean.webp" alt="" width="30">StarCoffee</a>
+  <nav aria-label="Main"><a href="#make">How we make it</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#find">Hours</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+  <div class="sun" aria-hidden="true"></div>
+  <h1><span><i>Cold</i></span> <span><i>coffee</i></span></h1>
+  <div class="cup"><img class="sp s1" src="img/splash.webp" alt="" width="785" height="319"><img class="sp s2" src="img/splash.webp" alt="" width="785" height="319"><img class="glass" src="img/hero.webp" alt="A tall glass of iced coffee with milk and a straw" width="392" height="900"></div>
+  <img class="bit b1" src="img/ice.webp" alt="" width="172" height="200"><img class="bit b2" src="img/bean.webp" alt="" width="186" height="194"><img class="bit b3" src="img/leaf.webp" alt="" width="197" height="143"><img class="bit b4" src="img/ice.webp" alt="" width="172" height="200"><img class="bit b5" src="img/bean.webp" alt="" width="186" height="194">
+  <div class="say"><p>Slow brewed, poured over ice, and gone before the ice is.</p><a class="btn" href="#menu">See the menu</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 497 1000" id="glass">
+    <defs><clipPath id="in"><path d="M16 140 82 962H415L481 140Z"/></clipPath></defs>
+    <g id="made"><path d="M6 128 74 975H423L491 128Z" fill="#ffffff55"/>
+    <g clip-path="url(#in)">
+      <g id="cof"><path d="M-500 26q62-26 125 0t125 0 125 0 125 0 125 0 125 0 125 0V1000H-500Z" fill="#4a1f0e"/></g>
+      <g id="milk"><path d="M0 0H497V330C430 300 420 480 350 420S300 640 250 560 190 420 150 520 90 330 0 400Z" fill="#f3dcbc"/><path d="M0 0H497V190C440 260 380 210 330 300S250 260 200 330 80 220 0 260Z" fill="#fff4e2"/></g>
+      <g id="ices"></g></g>
+    <path d="M6 128 74 975H423L491 128" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><path d="M52 210 98 800" stroke="#ffffff99" stroke-width="14" stroke-linecap="round"/></g>
+    <image id="real" href="img/pop1.webp" width="497" height="1000"/></svg></div>
+  <div><h2>How we make it</h2><ol id="steps">
+    <li><h3>Ice goes in first</h3><p>Big cubes, right to the top. Small ones melt and water it down.</p></li>
+    <li><h3>Then the coffee</h3><p>Brewed double strength, so it still tastes of something when it's cold.</p></li>
+    <li><h3>Milk goes in last</h3><p>Slowly, over the ice. That's where the stripes come from.</p></li>
+    <li><h3>Now drink it</h3><p>You can stir. We won't look.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Menu</h2><div id="filter" role="group" aria-label="Filter the menu"></div><ul id="list"></ul></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive coffee website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            
-         </section>
-
-         <!--==================== POPULAR ====================-->
-         <section class="popular section" id="popular">
-            
-         </section>
-
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            
-         </section>
-
-         <!--==================== PRODUCTS ====================-->
-         <section class="products section" id="products">
-            
-         </section>
-
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-      
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">It starts in a sack</h2><p class="rise">We buy whole beans and roast them a little darker than usual, because cold hides flavour. Then they rest for a few days before anyone grinds them.</p><p class="rise">Cold coffee takes patience. You only have to do the last part.</p></div>
+  <div class="sack rise"><img src="img/sack.webp" alt="A burlap sack full of coffee beans" width="798" height="698" loading="lazy"><img class="fall" src="img/bean.webp" alt="" width="186" height="194" loading="lazy"><img class="fall" src="img/bean.webp" alt="" width="186" height="194" loading="lazy"><img class="fall" src="img/bean.webp" alt="" width="186" height="194" loading="lazy"></div>
+</div></section>
+<section class="call" id="find"><div class="wrap two">
+  <div class="girl rise"><img src="img/girl.webp" alt="A barista in a green cap taking an order by phone" width="565" height="800" loading="lazy"></div>
+  <div><h2 class="rise">Open 9am to 10pm</h2><p class="rise">Monday to Saturday. We're closed on Sundays, because somebody has to roast.</p><p class="rise"><a class="btn" href="#menu">Order a glass</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true"><span style="--i:0">S</span><span style="--i:1">t</span><span style="--i:2">a</span><span style="--i:3">r</span><span style="--i:4">C</span><span style="--i:5">o</span><span style="--i:6">f</span><span style="--i:7">f</span><span style="--i:8">e</span><span style="--i:9">e</span></p><div class="wrap foot"><p>Finish it before the ice does.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your order</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
